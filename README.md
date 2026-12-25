@@ -1,7 +1,6 @@
 # Hi, I'm Selim Reza <img src="https://avatars.githubusercontent.com/u/7763876?v=4" width="35px"> 👋
 
-Full-stack engineer with 11+ years of experience building high-traffic platforms across AdTech, OTT streaming, payment gateways, and e-commerce. Guided teams of 5–10 engineers, architected microservices handling millions of daily requests, and drove legacy-to-modern migrations with zero downtime. Deep expertise in PHP (Laravel/Symfony), Java (Spring Boot), Node.js, React, and AWS cloud infrastructure (EKS, Terraform, CI/CD). Proven ability to reduce system latency, improve deployment velocity, and deliver secure, scalable software that drives business outcomes.
-
+Co-founder & CTO of AdZoic, an advertising technology company in Dhaka, Bangladesh. I lead the design and operation of its real-time bidding engine, data and reporting pipeline, model-training pipeline and cloud infrastructure. My research is about silent failures in production machine learning: results that look normal but are wrong. Software engineer since 2014, with earlier work in video streaming, payments and e-commerce.
 
 ## 📄 Research
 
@@ -29,9 +28,9 @@ How to cite:
 ### TECHNICAL SKILLS
 
 
-    Backend: PHP (Laravel, Symfony), Java (Spring Boot, Hibernate, JPA), Python (Flask, FastAPI), Node.js (NestJS)
+    Backend: PHP (Laravel, Symfony), Java (Spring Boot, Hibernate, JPA), Python (Flask, FastAPI), Node.js (NestJS), Go
     Frontend: React.js, Next.js, AngularJS, HTML/CSS, Tailwind
-    Databases: MySQL, PostgreSQL, Redis, Elasticsearch, Vector Databases
+    Databases: MySQL, PostgreSQL, Redis, Elasticsearch, Vector Databases, ClickHouse
     Messaging: Apache Kafka, RabbitMQ, Celery
     Cloud, DevOps: AWS (EKS, S3, EC2, RDS), Terraform, Kubernetes, Docker, GitLab CI CD, Jenkins
     Architecture: Microservices, DDD, Event-Driven, Strangler Pattern, RESTful APIs, OAuth2, Keycloak
